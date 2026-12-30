@@ -1,5 +1,9 @@
 # 联系人表格核对工具
 
+![Contact Sheet Review](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/contact-sheet-review/actions/workflows/checks.yml) · [发布版本](https://github.com/wenjun-uni/contact-sheet-review/releases)
+
 在本地检查 Excel 中的重复联系人、授权冲突和资料缺失。公开版从 WeChatMCP 本地扩展抽取表格读写部分，无需登录微信、连接 MCP 或提供密钥。工具不会发起好友请求或发送消息。
 
 ## 安装
@@ -36,3 +40,11 @@ python review.py contacts.xlsx --out checked.xlsx
 5 项离线测试覆盖 100 和 1,000 行合成样本、传递去重、授权冲突、历史状态、公式转文本和覆盖保护。
 
 本仓库仅含本地表格模块、测试与命令行入口。原安装包所用 [上游项目](https://github.com/zbvxbb622-code/wechat-mcp-friend-automation) 对应版本为 `5aae411`，保留 [原 MIT 许可](LICENSE)。
+
+## 相关项目
+
+[WeChat Follow-up](https://github.com/wenjun-uni/wechat-followup) · [Order Checkup](https://github.com/wenjun-uni/order-checkup) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。此授权不涵盖上游应用本身。
